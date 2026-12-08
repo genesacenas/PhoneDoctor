@@ -1,6 +1,14 @@
 # PhoneDoctor
 Phone diagnostic in one place
 
+![Phone Doctor poster](docs/phone-doctor-poster.png)
+
+*Phone Doctor, on the phone it examines.*
+
+![Phone Doctor running](docs/phone-doctor.jpg)
+
+*At work on the phone that built it — HEALTHY, no issues found: battery, storage, memory, CPU, network and device, all on one face.*
+
 ---
 
 All the phone's vital signs on one face — health verdict, battery, storage,
